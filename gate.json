@@ -1,4 +1,8 @@
 {
   "apiBase": "https://kampus-gate.pages.dev",
-  "updatedAt": "2026-12-09T11:40:00Z"
+  "fallbacks": [
+    "https://kampus-gate.pages.dev",
+    "https://cdn.hdticaret.com"
+  ],
+  "updatedAt": "2026-12-09T12:25:59Z"
 }
