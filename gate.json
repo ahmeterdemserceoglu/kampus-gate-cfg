@@ -1,8 +1,1 @@
-{
-  "apiBase": "https://kampus-gate.pages.dev",
-  "fallbacks": [
-    "https://kampus-gate.pages.dev",
-    "https://cdn.hdticaret.com"
-  ],
-  "updatedAt": "2026-12-09T12:25:59Z"
-}
+{"updatedAt":"2026-12-22T17:01:04Z","fallbacks":["https://takvimkjsdnf.netlify.app","https://kampus-gate.pages.dev"],"apiBase":"https://takvimkjsdnf.netlify.app"}
